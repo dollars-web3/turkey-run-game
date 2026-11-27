@@ -1,5 +1,9 @@
 # Turkey Run — Escape the Feast!
 
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/dollars-web3/turkey-run-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/dollars-web3/turkey-run-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
 A complete, original turkey escape game for the make.fun
 **turkey-run-game-01** bounty. You are the turkey. Thanksgiving is coming,
 the farmer has his carving knife out, and the only way out is across the
